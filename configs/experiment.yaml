@@ -1,0 +1,44 @@
+data:
+  msmarco_subset: 500000          # number of passages
+  msmarco_cache_dir: ./data/msmarco
+  nq_open_cache_dir: ./data/nq_open
+  embeddings_path: ./data/embeddings/msmarco_minilm.npy
+  norms_path: ./data/embeddings/msmarco_minilm_norms.npy
+  passage_ids_path: ./data/embeddings/passage_ids.npy
+
+embedding:
+  model_name: sentence-transformers/all-MiniLM-L6-v2
+  dim: 384
+  batch_size: 512
+  device: cuda
+
+quantization:
+  bit_widths: [1, 2, 3, 4]        # b ∈ {1,2,3,4}
+  methods:
+    - flat_fp32                    # oracle baseline
+    - turbo_mse                    # Algorithm 1: MSE-optimal
+    - turbo_ip                     # Algorithm 2: inner-product-optimal (QJL)
+    - faiss_pq                     # FAISS ProductQuantizer baseline
+  faiss_pq_m: 48                   # subspaces (384 / 48 = 8 dims each)
+  faiss_pq_nbits: 8                # bits per subspace centroid
+  lloyd_max_iters: 200
+  lloyd_max_n_samples: 2000000
+  rotation_seed: 42
+
+retrieval:
+  top_k: [1, 5, 10]               # Recall@{1,5,10}
+  mrr_cutoff: 10
+  batch_size: 256
+
+qa:
+  reader_model: google/flan-t5-base
+  max_input_length: 512
+  max_new_tokens: 50
+  batch_size: 32
+  device: cuda
+  top_k_passages: 5               # passages fed to reader
+
+output:
+  results_dir: ./experiments/results
+  plots_dir: ./experiments/plots
+  checkpoint_dir: ./experiments/checkpoints

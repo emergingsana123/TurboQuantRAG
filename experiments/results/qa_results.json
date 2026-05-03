@@ -1,0 +1,92 @@
+[
+  {
+    "method": "flat_fp32",
+    "bits": 32,
+    "n_questions": 1000,
+    "memory_bytes": 768000000,
+    "compression_ratio": 1.0,
+    "EM": 0.082,
+    "F1": 0.13348560110350347
+  },
+  {
+    "method": "turbo_mse",
+    "bits": 1,
+    "n_questions": 1000,
+    "memory_bytes": 194589824,
+    "compression_ratio": 32.0,
+    "EM": 0.076,
+    "F1": 0.1259479432265669
+  },
+  {
+    "method": "turbo_mse",
+    "bits": 2,
+    "n_questions": 1000,
+    "memory_bytes": 194589824,
+    "compression_ratio": 16.0,
+    "EM": 0.077,
+    "F1": 0.13125034973551603
+  },
+  {
+    "method": "turbo_mse",
+    "bits": 3,
+    "n_questions": 1000,
+    "memory_bytes": 194589824,
+    "compression_ratio": 10.666666666666666,
+    "EM": 0.081,
+    "F1": 0.13373340073097778
+  },
+  {
+    "method": "turbo_mse",
+    "bits": 4,
+    "n_questions": 1000,
+    "memory_bytes": 194589824,
+    "compression_ratio": 8.0,
+    "EM": 0.085,
+    "F1": 0.14132914357452717
+  },
+  {
+    "method": "turbo_ip",
+    "bits": 1,
+    "n_questions": 1000,
+    "memory_bytes": 218589825,
+    "compression_ratio": 16.0,
+    "EM": 0.074,
+    "F1": 0.12843950706830995
+  },
+  {
+    "method": "turbo_ip",
+    "bits": 2,
+    "n_questions": 1000,
+    "memory_bytes": 218589825,
+    "compression_ratio": 16.0,
+    "EM": 0.074,
+    "F1": 0.12843950706830995
+  },
+  {
+    "method": "turbo_ip",
+    "bits": 3,
+    "n_questions": 1000,
+    "memory_bytes": 218589825,
+    "compression_ratio": 10.666666666666666,
+    "EM": 0.076,
+    "F1": 0.12993498674802192
+  },
+  {
+    "method": "turbo_ip",
+    "bits": 4,
+    "n_questions": 1000,
+    "memory_bytes": 218589825,
+    "compression_ratio": 8.0,
+    "EM": 0.079,
+    "F1": 0.13211601521335176
+  },
+  {
+    "method": "faiss_pq",
+    "bits": 8,
+    "n_questions": 1000,
+    "memory_bytes": 24000000,
+    "compression_ratio": 32.0,
+    "EM": 0.076,
+    "F1": 0.12957833942802996
+  }
+]

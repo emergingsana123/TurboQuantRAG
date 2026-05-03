@@ -1,0 +1,29 @@
+torch>=2.1.0
+torchvision
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Embeddings & models
+sentence-transformers>=2.3.0
+transformers>=4.38.0
+accelerate>=0.27.0
+
+# Retrieval
+faiss-gpu>=1.7.4  # use faiss-cpu if no GPU
+datasets>=2.18.0
+pyarrow>=14.0.0
+
+# Evaluation
+rouge-score>=0.1.2
+evaluate>=0.4.0
+
+# Utilities
+tqdm>=4.66.0
+pyyaml>=6.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+seaborn>=0.13.0
+plotly>=5.18.0
+jupyter>=1.0.0
+ipykernel>=6.29.0
+jsonlines>=4.0.0

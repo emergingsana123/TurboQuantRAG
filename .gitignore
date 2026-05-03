@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Data — large files, downloaded automatically at runtime
+data/
+*.npy
+*.npy.gz
+*.bin
+*.pt
+*.pth
+
+# Experiment checkpoints
+experiments/checkpoints/
+
+# Logs (keep results JSONs, exclude verbose logs)
+experiments/results/*.log
+
+# Jupyter
+.ipynb_checkpoints/
+notebooks/analysis_executed.ipynb
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Claude Code internal
+.claude/
+
+# GCP / secrets
+*.json.key
+service_account*.json
+gcp_key*.json
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
