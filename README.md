@@ -4,7 +4,7 @@
 
 This project integrates [TurboQuant](https://arxiv.org/abs/2409.09913) — a theoretically grounded online vector quantization algorithm — into a full RAG pipeline and measures the compression-quality tradeoff at every stage: from raw MSE distortion, through retrieval recall, to downstream QA exact match. It provides the first empirical Pareto frontier of compression ratio vs QA accuracy for TurboQuant on MS-MARCO + NQ-open.
 
-> **Course project** — AMS 690, Spring 2026.
+> **Course project** — AMS 691, Spring 2026.
 
 ---
 
